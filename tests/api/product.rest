@@ -34,5 +34,5 @@ Content-Type: application/json
   "jumlah": 25
 }
 ### delete
-DELETE http://localhost:8080/api/products/13
+DELETE http://localhost:8080/api/products/6
 Authorization: Bearer my-secret-token
